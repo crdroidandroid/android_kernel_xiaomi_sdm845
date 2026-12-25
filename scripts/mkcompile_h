@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-2.0
 
 TARGET=$1
 ARCH=$2
@@ -52,8 +53,6 @@ if test -z "$KBUILD_BUILD_HOST"; then
 else
 	LINUX_COMPILE_HOST=$KBUILD_BUILD_HOST
 fi
-
-LINUX_COMPILE_BY="cooky"
 
 UTS_VERSION="#$VERSION"
 CONFIG_FLAGS=""
